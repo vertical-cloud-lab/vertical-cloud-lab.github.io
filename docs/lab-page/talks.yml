@@ -24,12 +24,6 @@ talks:
     youtube: YmvaeqOQAU4
     thumb: static/images/yt-YmvaeqOQAU4.jpg
 
-  - title: Towards an Autonomous Vertical Cloud Lab for Additively Manufactured Aerospace Alloys
-    event: MRS Fall Meeting 2025
-    length: 26 min
-    youtube: 6uJP2CKMbEM
-    thumb: static/images/yt-6uJP2CKMbEM.jpg
-
   - title: Discovering multi-material, tensegrity-inspired energy absorbers via closed-loop Bayesian optimization
     event: ASME IDETC-CIE 2026, student talk, recorded at group meeting
     length: 19 min
