@@ -521,6 +521,8 @@ def build(src):
     for name, body in blocks.items():
         pat = re.compile(rf"(<!-- BEGIN {name} -->)(.*?)(<!-- END {name} -->)", re.S)
         if not pat.search(out):
+            if name == "updated":  # optional: the footer no longer shows a date (2026-12-08)
+                continue
             err(f"index.html has no <!-- BEGIN {name} --> ... <!-- END {name} --> block")
             continue
         inline = name == "updated"
