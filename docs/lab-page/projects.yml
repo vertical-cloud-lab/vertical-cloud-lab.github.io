@@ -29,8 +29,8 @@ featured:
     image: static/images/proj-tensegrity.jpg
     blurb: "Experiment-driven Bayesian optimization of tensegrity-inspired structures, printed in one piece from rigid PLA and flexible TPU and drop-tested. 35 specimens in four batches; the final batch's best-predicted design reached a transmissibility of 0.803, 10% below the best initial specimen."
 
-  # PR 501's page, served from this repo's Pages site at /byu-vcl/vertical-lab/
-  # (pages.yml publishes docs/vertical-lab/ there).
+  # PR 501's page, served from byu-vcl's Pages site at /byu-vcl/
+  # (/byu-vcl/vertical-lab/ redirects there since byu-vcl PR 549).
   - name: Vertical lab and CB 154
     repo: vertical-cloud-lab/byu-vcl
     page: https://vertical-cloud-lab.github.io/byu-vcl/
