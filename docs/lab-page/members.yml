@@ -66,7 +66,7 @@ people:
     status: current
     start: 2026
     github: gage-erickson
-    projects: [Digital Alloy Lab, CALIBER, Custom induction furnace]
+    projects: [Digital Alloy Lab, CALIBER, Custom induction furnace, Powder doser]
     listed: false
     source: https://github.com/vertical-cloud-lab/byu-vcl/issues/325#issuecomment-6665903664
 
